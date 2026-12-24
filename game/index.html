@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>BotArena — sealed-bid delivery duels</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="BotArena home"><span class="brand-mark">B</span><span>BOT<span class="brand-light">ARENA</span><small>THE SEALED-BID LAB</small></span></a>
+      <div class="top-status"><span class="live-dot"></span> SIMULATION READY <span class="status-divider"></span> OFFLINE MODE</div>
+      <button class="seed-pill" id="seed-pill" title="Current match seed"><span>SEED</span> ARENA-042</button>
+    </header>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-tab="arena"><span class="nav-icon">◫</span><span>Arena</span><kbd>01</kbd></button>
+          <button class="nav-item" data-tab="replay"><span class="nav-icon">◴</span><span>Replay lab</span><kbd>02</kbd></button>
+          <button class="nav-item" data-tab="league"><span class="nav-icon">⌘</span><span>Leaderboard</span><kbd>03</kbd></button>
+          <button class="nav-item" data-tab="compare"><span class="nav-icon">⇄</span><span>Compare</span><kbd>04</kbd></button>
+          <button class="nav-item" data-tab="developer"><span class="nav-icon">⌁</span><span>Developer</span><kbd>05</kbd></button>
+        </nav>
+        <div class="side-rule"></div>
+        <div class="nav-label">ACTIVE DUEL</div>
+        <div class="duel-mini">
+          <div class="mini-bot"><span class="bot-avatar mint">P</span><span><b id="mini-one">Pacer · 01</b><small>SEAT 1</small></span><i></i></div>
+          <div class="mini-vs">VS <span>30 ORDERS</span></div>
+          <div class="mini-bot"><span class="bot-avatar violet">U</span><span><b id="mini-two">Undercut</b><small>SEAT 2</small></span><i></i></div>
+        </div>
+        <div class="sidebar-foot"><span class="foot-emblem">✳</span><span>BUILT FOR<br><b>FAIR PLAY</b></span><span class="foot-version">v1.0</span></div>
+      </aside>
+      <main id="app" class="main-content" aria-live="polite"></main>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
