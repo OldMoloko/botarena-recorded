@@ -2,6 +2,10 @@
 
 An original, offline-first sealed-bid delivery duel. The game is a static browser app under `game/`, with a deterministic simulation engine and no runtime dependencies, remote calls, or external assets.
 
+[![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/OldMoloko/botarena-recorded/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/OldMoloko/botarena-recorded/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+
 ## Run
 
 Serve this directory with any local static HTTP server, then open `game/` (for example, `python -m http.server 8080` and visit `http://localhost:8080/game/`). The browser must be able to load ES modules; opening the HTML directly as a `file:` URL is not supported.
